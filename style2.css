@@ -1,0 +1,115 @@
+body {
+  text-align: center;
+  font-family:'Montserrat', Arial, sans-serif;
+  padding: 0;
+  background-color: #fefefe;
+  color: maroon;
+}
+
+/* Headings */
+h1 {
+  font-weight: 700;
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 28px;
+  margin: 15px 0;
+}
+
+/* Paragraphs */
+p {
+  font-weight: 400;
+  font-size: 18px;
+  margin: 10px 20px;
+  line-height: 1.5;
+}
+
+/* SOS Button */
+#sosBtn {
+  background-color: #d6336c;
+  color: white;
+  font-size: 40px;
+  padding: 25px 70px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#sosBtn:hover {
+  background-color: #a61e4d;
+  transform: scale(1.05);
+}
+
+/* Links / Options */
+a {
+  text-decoration: none;
+  font-size: 20px;
+  color: maroon;
+  display: inline-block;
+  margin: 10px;
+  padding: 8px 20px;
+  border: 1px solid maroon;
+  border-radius: 15px;
+  transition: 0.2s;
+}
+
+a:hover {
+  background-color: maroon;
+  color: white;
+}
+
+/* Forms */
+input, select {
+  padding: 8px 12px;
+  margin: 5px 0;
+  border-radius: 10px;
+  border: 1px solid maroon;
+  font-size: 16px;
+  width: 80%;
+}
+
+button[type="submit"] {
+  background-color: #d6336c;
+  color: white;
+  font-size: 20px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: #a61e4d;
+  transform: scale(1.05);
+}
+
+/* Form sections */
+form {
+  background-color: #fff0f5;  /* subtle pinkish background */
+  display: inline-block;
+  padding: 25px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+  #sosBtn {
+    font-size: 32px;
+    padding: 20px 50px;
+  }
+
+  input, select {
+    width: 90%;
+  }
+
+  form {
+    padding: 20px 20px;
+  }
+}
